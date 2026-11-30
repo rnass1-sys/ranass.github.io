@@ -1,0 +1,16 @@
+INPUT:
+    - first_name (str): Student first name
+    - last_name (str): Student last name
+    - district_code (str): District code ('I', 'O', 'X', 'G')
+    - enrolled_credits (float): Number of enrolled credit hours
+
+PROCESSING:
+    1. Define dictionary tuition_rates = {'I': 250.00, 'O': 500.00, 'X': 800.00, 'G': 250.00}.
+    2. Loop through codes ['I', 'O', 'X', 'G'] and prompt user for student details.
+    3. Instantiate a Student object for each code and append to students list.
+    4. Look up rate using tuition_rates.get(district_code, 500.00).
+    5. Calculate tuition = enrolled_credits * rate for each student.
+
+OUTPUT:
+    - Input prompts for each of the four district codes
+    - Final tuition report displaying name, district code, credits, and tuition owed

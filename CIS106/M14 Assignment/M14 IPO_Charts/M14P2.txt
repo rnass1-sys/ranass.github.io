@@ -1,0 +1,18 @@
+INPUT:
+    - first_name (str): Student first name
+    - last_name (str): Student last name
+    - district_code (str): District code ('I' or 'O')
+    - enrolled_credits (float): Number of enrolled credit hours
+
+PROCESSING:
+    1. Prompt user for first_name, last_name, district_code, and enrolled_credits.
+    2. Instantiate Student object and convert district_code to uppercase.
+    3. Determine rate in compute_tuition():
+       - If district_code == 'I': rate = 250.00
+       - Else: rate = 500.00
+    4. Calculate tuition = enrolled_credits * rate.
+
+OUTPUT:
+    - Input prompts for student information
+    - Student full name and district code
+    - Computed tuition owed formatted as currency

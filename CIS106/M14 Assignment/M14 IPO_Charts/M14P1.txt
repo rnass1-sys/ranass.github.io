@@ -1,0 +1,17 @@
+INPUT:
+    - first (str): Employee first name
+    - last (str): Employee last name
+    - pay (float): Employee annual salary
+    - bonus_rate (float): Bonus rate entered by user (e.g., 0.10)
+
+PROCESSING:
+    1. Instantiate Employee object and initialize attributes (first, last, pay, email).
+    2. Format employee full name via fullname() method.
+    3. Prompt user for bonus_rate.
+    4. Compute bonus = bonus_rate * self.pay via compute_bonus() method.
+
+OUTPUT:
+    - Employee email address
+    - Employee full name
+    - Prompt for bonus rate
+    - Calculated bonus amount formatted as currency
