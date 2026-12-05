@@ -1,0 +1,15 @@
+Input:
+  - Car details (make, model, sticker_price) for car1 and car2
+  - Sportcar details (make, model, sticker_price) for sportcar1 and sportcar2
+  - List of all 8 option combinations ('Y'/'N')
+
+Processing:
+  1. Instantiate two Car objects (car1, car2) and display their prices.
+  2. Instantiate two Sportcar objects (sportcar1, sportcar2).
+  3. Loop through all 8 option combinations for each Sportcar.
+  4. Set options using SportWheels, SportEngine, and SportInterior.
+  5. Calculate total price using updated_price().
+  
+Output:
+  - Console display of standard Car details and discount prices
+  - Console display of Sportcar updated prices for all 8 option combinations

@@ -1,0 +1,12 @@
+Input:
+  - Employee details (first, last, pay) for emp_1 and emp_2
+  - Manager details (first, last, pay) for mgr_1 and mgr_2
+
+Processing:
+  1. Instantiate two Employee objects (emp_1, emp_2).
+  2. Instantiate two Manager objects (mgr_1, mgr_2).
+  3. Retrieve fullname, email, pay, and compute bonuses for each object.
+  
+Output:
+  - Console display of employee details and standard bonus
+  - Console display of manager details and 40% long-term bonus
