@@ -1,0 +1,24 @@
+Make: Chevrolet
+Model: Chevrolet
+Sticker Price: $70,000.00
+Discount Price: $63,000.00
+Final Price: $69,000.00
+------------------------------
+Make: Toyota
+Model: Supra
+Sticker Price: $50,000.00
+Discount Price: $45,000.00
+Final Price: $45,000.00
+------------------------------
+Make: Ford
+Model: Mustang
+Sticker Price: $45,000.00
+Discount Price: $40,500.00
+Final Price: $44,500.00
+------------------------------
+Make: Dodge
+Model: Challenger
+Sticker Price: $60,000.00
+Discount Price: $54,000.00
+Final Price: $57,000.00
+------------------------------

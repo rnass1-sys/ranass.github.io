@@ -1,0 +1,27 @@
+Input:
+  - Vehicle make
+  - Vehicle model
+  - Sticker price
+  - Sport Wheels option (Yes/No)
+  - Sport Engine option (Yes/No)
+  - Sport Interior option (Yes/No)
+
+Processing:
+  - Create a Sportcar object using the user's input.
+  - Calculate the discount price by multiplying the sticker price by 90%.
+  - Add $1,000 if Sport Wheels is selected.
+  - Add $3,000 if Sport Engine is selected.
+  - Add $2,000 if Sport Interior is selected.
+  - Calculate the final price.
+  - Display the results in the GUI window.
+  - Create car_results.txt if it does not exist.
+  - Append the results to car_results.txt.
+  
+Output:
+  - Make
+  - Model
+  - Sticker Price
+  - Discount Price
+  - Final Price
+  - Results displayed on the screen
+  - Results saved to car_results.txt
