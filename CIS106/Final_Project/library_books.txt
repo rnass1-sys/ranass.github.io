@@ -1,0 +1,5 @@
+Harry Potter|J.K. Rowling|Fantasy|1997
+The Shadow of the Wind|Carlos Ruiz Zafón|Mystery|2001
+My Life Next Door|Huntley Fitzpatrick|Romance|2012
+Dune|Frank Herbert|Science Fiction|1965
+Atomic Habits|James Clear|Nonfiction|2018
